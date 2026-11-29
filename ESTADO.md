@@ -1,8 +1,8 @@
 # Estado del testigo
 
-Última mirada: 2026-11-29T21:17:04.266Z · veredicto: **bien**
+Última mirada: 2026-11-29T22:17:42.510Z · veredicto: **bien**
 
-- Raíz 21 · 287 firmas · publicada el 2026-11-29T18:39:42.119Z · Bitcoin: en curso
+- Raíz 21 · 287 firmas · publicada el 2026-11-29T18:39:42.119Z · Bitcoin: confirmado
 - Formato 2 · corte al formato 2 en la raíz 17
 - Sello compuesto: Ed25519 verifica · ML-DSA-87 verifica · SLH-DSA-SHA2-256s verifica · transición: ML-DSA-65 verifica · SLH-DSA-SHA2-128s verifica
 - Consistencia: misma raíz que la última vez

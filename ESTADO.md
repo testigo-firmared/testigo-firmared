@@ -1,6 +1,6 @@
 # Estado del testigo
 
-Última mirada: 2026-12-22T11:11:52.361Z · veredicto: **bien**
+Última mirada: 2026-12-22T13:32:11.377Z · veredicto: **bien**
 
 - Raíz 23 · 289 firmas · publicada el 2026-11-30T23:23:57.590Z · Bitcoin: confirmado
 - Formato 2 · corte al formato 2 en la raíz 17
